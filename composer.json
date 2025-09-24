@@ -1,0 +1,23 @@
+{
+  "name": "qbind/vat-test",
+  "description": "VAT number validator app",
+  "require": {
+    "php": "^8.1",
+    "ext-pdo": "*",
+    "ext-json": "*",
+    "ext-fileinfo": "*"
+  },
+  "require-dev": {
+    "squizlabs/php_codesniffer": "^4.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Vat\\": "src/Vat/"
+    }
+  },
+  "scripts": {
+    "dump": "composer dump-autoload -o",
+    "lint": "vendor/bin/phpcs --standard=PSR12 --extensions=php src/ public/",
+    "lint:fix": "vendor/bin/phpcbf --standard=PSR12 --extensions=php src/ public/"
+  }
+}
